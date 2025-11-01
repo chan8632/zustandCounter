@@ -9,9 +9,9 @@ function App() {
 
   return (
     <div className="App">
-      <h1>
+      <h3>
         App: <span className="number-display">{count}</span>
-      </h1>
+      </h3>
       <CountBox />
       <div>
         <div className="button-container">

@@ -6,9 +6,9 @@ function CountBox() {
   const { count } = useCounterStore();
 
   return (
-    <h2>
+    <h3>
       CountBox: <span className="number-display">{count}</span>
-    </h2>
+    </h3>
   );
 }
 

@@ -15,7 +15,7 @@ body {
 .App {
   text-align: center;
   background-color: #282c34; /* 컨테이너 배경 (앰프/장비 느낌) */
-  padding: 40px;
+  padding: 5px;
   border-radius: 15px;
   box-shadow: 0 0 30px rgba(0, 0, 0, 0.5); /* 그림자 효과 */
   border: 3px solid #61dafb; /* 봇치 핑크색 테두리 (약간 수정) */
@@ -23,9 +23,8 @@ body {
   width: 90%;
 }
 
-.App h1,
-.App h2 {
-  font-size: 3em;
+.App h3 {
+  font-size: 2em;
   letter-spacing: 2px;
 }
 
@@ -34,13 +33,13 @@ body {
   flex-wrap: wrap; /* 버튼이 많아지면 줄바꿈 */
   justify-content: center;
   gap: 15px; /* 버튼 사이 간격 */
-  margin-top: 30px;
+  margin-top: 15px;
 }
 
 .App button {
   background-color: #4a4a4a; /* 어두운 버튼 배경 */
   color: #e0e0e0;
-  border: 2px solid #4695E9; /* 봇치 핑크 테두리 */
+  border: 2px solid #4695e9; /* 봇치 핑크 테두리 */
   padding: 12px 25px;
   font-size: 1.2em;
   cursor: pointer;
@@ -52,7 +51,7 @@ body {
 }
 
 .App button:hover {
-  background-color: #4695E9; /* 호버 시 봇치 핑크 */
+  background-color: #4695e9; /* 호버 시 봇치 핑크 */
   color: #1a1a1a;
   transform: translateY(-3px); /* 약간 위로 떠오르는 효과 */
   box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
@@ -64,7 +63,7 @@ body {
 }
 
 .number-display {
-  font-size: 2.5em;
+  font-size: 1.5em;
   color: #f0f0f0; /* 밝은 숫자 색상 */
   margin-bottom: 15px;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
